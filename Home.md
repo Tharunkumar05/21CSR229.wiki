@@ -98,5 +98,13 @@ Summary of Git Commands
 
 Following these steps will help you create and merge a pull request on GitHub.
 
+Screenshots for Pull request
+![Screenshot (114)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/bfea1d05-53f6-4161-86b5-b8c6971dca8d)
+![Screenshot (115)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/3130809d-281d-473f-a3e1-6b3e99cd98d4)
+![Screenshot (116)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/2f480954-a236-434f-9b4a-86756662fd94)
+![Screenshot (117)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/67a0595e-0df8-4bc7-98e8-a451bcfef024)
+![Screenshot (118)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/a5f8b2b2-b477-44e8-9c28-942d89856929)
+![Screenshot (119)](https://github.com/Tharunkumar05/21CSR229/assets/93645370/3699d76e-04a9-4685-906a-4109785c14d4)
+
 
 
